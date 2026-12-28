@@ -50,7 +50,7 @@ pre.example-preformatted, pre[class^="example"], pre[class^="lisp"] {
 
 body.light-theme, body.dark-theme {
   color:var(--toggled-color);
-  background:var(--toggled-background-color);
+  background-color:var(--toggled-background-color);
   nav ul li a[href="/"] {
     color:var(--toggled-color);
   }

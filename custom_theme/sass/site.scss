@@ -15,7 +15,7 @@ div[role=search] {
 
 body {
     color:var(--color);
-    background:var(--background-color);
+    background-color:var(--background-color);
     font-family:sans-serif;
     margin:0;
     line-height:1.2;
@@ -100,7 +100,7 @@ pre {
     code[class^="language-"] {
       padding:0.5em;
       display:inline-block;
-      background:var(--highlight-code-background-color);
+      background-color:var(--highlight-code-background-color);
       font-size:small;
     }
 }
