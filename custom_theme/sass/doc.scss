@@ -26,3 +26,6 @@ a[href]:visited {
   color:var(--visited-color) !important;
 }
 
+.multitable td {
+  background-color: var(--highlight-code-background-color) !important;
+}
