@@ -1,12 +1,12 @@
 @import url("darkmode.css");
 
 html {
-  background:var(--site-background-color);
+  background-color:var(--site-background-color);
 }
 
 body {
   color:var(--color);
-  background:var(--background-color);
+  background-color:var(--background-color);
 }
 
 h1, h2, h3, h4, h5, h6, dt, div.example {
@@ -14,7 +14,7 @@ h1, h2, h3, h4, h5, h6, dt, div.example {
 }
 
 div.example {
-  background:var(--example-background-color);
+  background-color:var(--example-background-color);
   filter:brightness(var(--example-brightness));
 }
 
